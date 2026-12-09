@@ -1,20 +1,20 @@
 {
-  "name": "django_choices",
-  "package": "django-choices",
-  "version": "1.0.0",
-  "title": "مكتبة django_choices — مكتبة djchoices للغة APL للغة APL",
-  "description": "مكتبة djchoices للغة APL. كلمات عربية للغة APL تلف حزمة djchoices.",
-  "entry": "django_choices_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-choices"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_choices"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_choices"
+ "name": "django_choices",
+ "package": "django-choices",
+ "version": "1.0.0",
+ "title": "مكتبة django_choices للغة APL",
+ "description": "مكتبة djchoices للغة APL. كلمات عربية للغة APL تلف حزمة djchoices.",
+ "entry": "django_choices_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-choices"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_choices"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_choices"
 }
