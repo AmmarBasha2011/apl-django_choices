@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_choices للغة APL
 
 مكتبة djchoices للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `djchoices`.
